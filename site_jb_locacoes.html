@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JB Locações e Festas — escolha os itens para seu evento e peça seu orçamento pelo WhatsApp em Lagoa da Prata e região.">
+<title>JB Locações e Festas | Faça seu orçamento</title>
+<style>
+:root{--green:#168447;--dark:#101713;--muted:#66716a;--light:#f4f7f4;--line:#e3eae5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900}.mark{width:43px;height:43px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:19px}.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted)}
+nav{display:flex;gap:20px;font-size:14px;font-weight:700}nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:#fff;padding:13px 19px;border:0;border-radius:8px;font-weight:800;cursor:pointer}.btn:hover{background:#106b38}.btn.secondary{background:#e7f5ec;color:#116b39}
+.hero{background:linear-gradient(105deg,rgba(8,19,12,.92),rgba(8,19,12,.65)),url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:88px 0}
+.hero-content{max-width:690px}.eyebrow{color:#8ee0ad;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:900}.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.04;letter-spacing:-2px;margin:14px 0}.hero p{font-size:18px;color:#e0e8e2;max-width:590px}.hero .btn{margin-top:12px}
+.trust{background:var(--green);color:#fff}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:18px 0;text-align:center;font-size:14px;font-weight:800}
+section{padding:65px 0}.section-head{max-width:680px;margin-bottom:28px}.section-head .eyebrow{color:var(--green)}h2{font-size:clamp(29px,4vw,40px);line-height:1.12;letter-spacing:-1px;margin:9px 0 12px}.section-head p,.muted{color:var(--muted)}
+.catalog{background:var(--light)}.catalog-layout{display:grid;grid-template-columns:1.5fr .85fr;gap:24px;align-items:start}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.product{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px;display:flex;gap:12px;align-items:center}
+.product .symbol{width:43px;height:43px;border-radius:10px;background:#e7f5ec;display:grid;place-items:center;font-size:21px;flex-shrink:0}
+.product h3{font-size:15px;margin:0 0 3px}.product p{font-size:12px;color:var(--muted);margin:0}
+.qty{margin-left:auto;width:68px;flex-shrink:0}.qty label{font-size:10px;color:var(--muted);display:block}.qty input{width:100%;padding:9px;border:1px solid #ccd8cf;border-radius:7px;font-size:15px}
+.orderbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;position:sticky;top:94px}.orderbox h3{margin:0 0 5px}.orderbox>p{font-size:13px;color:var(--muted);margin-top:0}.field{margin:13px 0}.field label{display:block;font-size:12px;font-weight:800;margin-bottom:5px}.field input,.field textarea{width:100%;padding:11px;border:1px solid #ccd8cf;border-radius:7px;font:inherit;font-size:14px}.field textarea{min-height:72px;resize:vertical}.order-summary{background:var(--light);border-radius:8px;padding:12px;margin:14px 0;font-size:13px}.order-summary strong{display:block;margin-bottom:5px}.order-summary ul{margin:0;padding-left:18px;color:#4e5a52}.orderbox .btn{width:100%}.hint{font-size:11px;color:var(--muted);margin:9px 0 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.dark-panel{background:var(--dark);color:#fff;border-radius:16px;padding:30px}.dark-panel p{color:#d1dbd4}.ticks{padding:0;list-style:none}.ticks li{margin:10px 0}.ticks li:before{content:"✓";color:#65d58d;font-weight:900;margin-right:9px}
+.cta{background:var(--dark);color:#fff;text-align:center}.cta p{color:#d1dbd4;max-width:620px;margin:0 auto 22px}
+footer{padding:25px 0;background:#0a100c;color:#c6d0c9;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;background:#20b85a;color:#fff;padding:13px 17px;border-radius:50px;font-weight:900;box-shadow:0 8px 25px #0003;z-index:6}
+@media(max-width:800px){nav{display:none}.catalog-layout{grid-template-columns:1fr}.orderbox{position:static}.products{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.trust-grid{font-size:12px}}
+@media(max-width:430px){.nav>.btn{padding:10px 12px;font-size:12px}.hero{padding:70px 0}.trust-grid{grid-template-columns:1fr;gap:5px}.product{padding:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">JB</span><span>JB LOCAÇÕES<small>E FESTAS</small></span></a>
+<nav><a href="#catalogo">Catálogo</a><a href="#empresa">A JB</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="#catalogo">Montar pedido</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-content">
+<div class="eyebrow">Lagoa da Prata e região</div>
+<h1>A estrutura da sua festa começa aqui.</h1>
+<p>Mesas, cadeiras, tendas, freezers e muito mais. Escolha os itens, informe as quantidades e envie seu pedido de orçamento direto para a JB pelo WhatsApp.</p>
+<a class="btn" href="#catalogo">Escolher itens para meu evento ↓</a>
+</div></section>
+<div class="trust"><div class="wrap trust-grid"><div>✓ Qualidade e cuidado</div><div>✓ Entrega e retirada</div><div>✓ Atendimento direto</div></div></div>
+<section class="catalog" id="catalogo"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Monte seu orçamento</div><h2>O que você precisa para seu evento?</h2><p>Preencha as quantidades dos itens desejados. Você pode selecionar vários produtos no mesmo pedido. A equipe confirma valores e disponibilidade pelo WhatsApp.</p></div>
+<div class="catalog-layout">
+<div class="products" id="products">
+<div class="product"><div class="symbol">▦</div><div><h3>Jogo de mesa</h3><p>Mesa com cadeiras</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Jogo de mesa"></div></div>
+<div class="product"><div class="symbol">▤</div><div><h3>Mesa avulsa</h3><p>Mesa individual</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Mesa avulsa"></div></div>
+<div class="product"><div class="symbol">▥</div><div><h3>Cadeira avulsa</h3><p>Cadeiras extras</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Cadeira avulsa"></div></div>
+<div class="product"><div class="symbol">⌂</div><div><h3>Tenda 3×3</h3><p>Cobertura para seu evento</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Tenda 3x3"></div></div>
+<div class="product"><div class="symbol">⌂</div><div><h3>Tenda 4×4</h3><p>Cobertura para seu evento</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Tenda 4x4"></div></div>
+<div class="product"><div class="symbol">⌂</div><div><h3>Tenda 5×5</h3><p>Cobertura para seu evento</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Tenda 5x5"></div></div>
+<div class="product"><div class="symbol">⌂</div><div><h3>Tenda 6×6</h3><p>Cobertura para seu evento</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Tenda 6x6"></div></div>
+<div class="product"><div class="symbol">❄</div><div><h3>Freezer</h3><p>Informe o tamanho nas observações</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Freezer"></div></div>
+<div class="product"><div class="symbol">▧</div><div><h3>Caixa térmica</h3><p>Informe a capacidade nas observações</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Caixa térmica"></div></div>
+<div class="product"><div class="symbol">▥</div><div><h3>Gradil</h3><p>Para organização e isolamento</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Gradil"></div></div>
+<div class="product"><div class="symbol">✦</div><div><h3>Itens de buffet</h3><p>Pratos, taças, talheres e réchauds</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Itens de buffet"></div></div>
+<div class="product"><div class="symbol">＋</div><div><h3>Outros itens</h3><p>Descreva nas observações</p></div><div class="qty"><label>Quantidade</label><input type="number" min="0" step="1" value="0" data-name="Outros itens"></div></div>
+</div>
+<aside class="orderbox">
+<h3>Seu pedido de orçamento</h3><p>Adicione os itens e complete seus dados.</p>
+<div class="field"><label for="client">Seu nome</label><input id="client" placeholder="Como podemos chamar você?"></div>
+<div class="field"><label for="date">Data do evento</label><input id="date" type="date"></div>
+<div class="field"><label for="place">Local / bairro</label><input id="place" placeholder="Onde será o evento?"></div>
+<div class="field"><label for="notes">Observações</label><textarea id="notes" placeholder="Tamanhos, cores, horários ou outros detalhes..."></textarea></div>
+<div class="order-summary"><strong>Itens selecionados</strong><div id="summary" class="muted">Nenhum item selecionado ainda.</div></div>
+<button class="btn" type="button" onclick="sendOrder()">Enviar pedido pelo WhatsApp ↗</button>
+<p class="hint">Este é um pedido de orçamento. Valores, disponibilidade, entrega e retirada serão confirmados pela equipe JB.</p>
+</aside>
+</div></div></section>
+<section id="empresa"><div class="wrap about-grid">
+<div><div class="eyebrow">JB Locações e Festas</div><h2>Mais tranquilidade para você. Mais estrutura para sua festa.</h2><p class="muted">Atendimento próximo e soluções práticas em locação para eventos em Lagoa da Prata e região.</p><ul class="ticks"><li>Variedade de equipamentos</li><li>Entrega e retirada dos itens alugados</li><li>Orçamento direto pelo WhatsApp</li><li>Atendimento para eventos de diferentes tamanhos</li></ul></div>
+<div class="dark-panel"><div class="eyebrow">Nosso compromisso</div><h2>Estética, segurança, preço e qualidade.</h2><p>Da escolha dos itens à entrega, nosso objetivo é ajudar você a montar um evento bonito, organizado e bem estruturado.</p><strong>JB não para. Chama no certo!</strong></div>
+</div></section>
+<section class="cta" id="contato"><div class="wrap"><div class="eyebrow">Estamos às ordens</div><h2>Seu evento merece a estrutura da JB.</h2><p>Fale com nossa equipe e solicite seu orçamento.</p><a class="btn" href="https://wa.me/5537998400918?text=Ol%C3%A1!%20Quero%20fazer%20um%20or%C3%A7amento%20com%20a%20JB%20Loca%C3%A7%C3%B5es." target="_blank">WhatsApp · (37) 99840-0918</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>JB LOCAÇÕES E FESTAS</strong><br>Lagoa da Prata e região</div><div>© 2026 JB Locações e Festas. Todos os direitos reservados.</div></div></footer>
+<a class="float" href="https://wa.me/5537998400918?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank">WhatsApp ↗</a>
+<script>
+const inputs=[...document.querySelectorAll('.qty input')];
+function selectedItems(){return inputs.map(i=>({name:i.dataset.name,qty:Math.max(0,parseInt(i.value||'0',10)||0)})).filter(x=>x.qty>0)}
+function updateSummary(){const items=selectedItems();const el=document.getElementById('summary');el.innerHTML=items.length?'<ul>'+items.map(x=>`<li>${x.qty} × ${x.name}</li>`).join('')+'</ul>':'Nenhum item selecionado ainda.'}
+inputs.forEach(i=>i.addEventListener('input',updateSummary));
+function sendOrder(){
+ const items=selectedItems();
+ if(!items.length){alert('Selecione pelo menos um item para pedir seu orçamento.');return}
+ const name=document.getElementById('client').value.trim();
+ const date=document.getElementById('date').value;
+ const place=document.getElementById('place').value.trim();
+ const notes=document.getElementById('notes').value.trim();
+ const dateBR=date?date.split('-').reverse().join('/'):'A confirmar';
+ const message=['Olá! Vim pelo site da JB Locações e gostaria de um orçamento.','',`Nome: ${name||'Não informado'}`,`Data do evento: ${dateBR}`,`Local: ${place||'A confirmar'}`,'','Itens desejados:',...items.map(x=>`- ${x.qty} × ${x.name}`),'',`Observações: ${notes||'Nenhuma'}`,'','Por favor, confirmem valores e disponibilidade. Obrigado!'].join('\n');
+ window.open('https://wa.me/5537998400918?text='+encodeURIComponent(message),'_blank');
+}
+</script>
+</body></html>
